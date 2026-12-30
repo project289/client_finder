@@ -1,7 +1,12 @@
-# client_finder
-# Proxmox Client Finder Agent (Claude Desktop MCP + Skill)
+# Proxmox Client Finder Agent (MCP + Skill)
 
-A local **MCP scraper server + Claude Skill** for the **Claude Desktop (Electron) app** (not Claude Code) that finds prospective clients for **Proxmox server setup** ($100–$300+ budget, Payoneer-friendly) across **USA, UK, Canada, and Pakistan**.
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-Electron-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-MCP%20Compatible-DA7857?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-10%20Free%20Engines-0EA5E9?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)
+
+A local **MCP scraper server + Claude Skill** built primarily for the **Claude Desktop (Electron) app** (and MCP-compatible with **Claude Code**) that finds prospective clients for **Proxmox server setup** ($100–$300+ budget, Payoneer-friendly) across **USA, UK, Canada, and Pakistan**.
 
 ## Features
 - Searches **10 free search engines** (no API keys required):
